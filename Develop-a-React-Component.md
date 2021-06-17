@@ -29,10 +29,10 @@ In this Wiki, I would like to document how I create this React component and pub
    In another terminal,
 
    ```bash
-   cd reactjs-rating-component && yarn start
+   cd reactjs-rating-component/example && yarn start
    ```
 
-3. Modify 
+3. Modify src/index.js
 
    ```jsx
    import React from 'react';
@@ -92,13 +92,37 @@ In this Wiki, I would like to document how I create this React component and pub
    export default RatingComponent
    ```
 
-3. Build application.
+4. Modify example/src/App.js for testing
+
+   ```jsx
+   import React from 'react'
+
+   import RatingComponent from 'reactjs-rating-component'
+   import 'reactjs-rating-component/dist/index.css'
+
+
+   const App = () => {
+     return <>
+       <RatingComponent heading="C#" subheading="6 months" rate="2" starColor="purple" />
+       <RatingComponent heading="Java" subheading="11 years" rate="4" />
+       <RatingComponent heading="JavaScript" subheading="10 years" rate="4" headingColor='purple' subheadingColor='orange' starColor="green" />
+       <RatingComponent heading="Node.js" subheading="6 months" rate="3" starColor="purple" />
+       <RatingComponent heading="React" subheading="6 months" rate="2" starColor="purple" />
+     </>
+   }
+
+   export default App
+   ```
+
+   View the demo at http://localhost:3000/.
+
+5. Build application.
 
    `npm run build`
 
    `serve -s build`
 
-4. Run application.
+6. Run application.
 
    `cd myfirstreac`
 
