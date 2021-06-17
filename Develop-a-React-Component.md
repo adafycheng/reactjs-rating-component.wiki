@@ -4,6 +4,8 @@ In this Wiki, I would like to document how I create this React component and pub
 
 1. Prerequisites
 
+   1. Install required libraries
+
    ```bash
    npm install react react-dom
 
@@ -14,7 +16,9 @@ In this Wiki, I would like to document how I create this React component and pub
    npm install yarn
    ```
 
-2. Use the create-react-library to create a template
+   2. Register a free account in [npm, Inc.](https://www.npmjs.com/)
+
+1. Use the create-react-library to create a template
 
    ```bash
    npm install -g create-react-library && create-react-library
@@ -32,7 +36,7 @@ In this Wiki, I would like to document how I create this React component and pub
    cd reactjs-rating-component/example && yarn start
    ```
 
-3. Modify src/index.js
+1. Modify src/index.js
 
    ```jsx
    import React from 'react';
@@ -92,7 +96,7 @@ In this Wiki, I would like to document how I create this React component and pub
    export default RatingComponent
    ```
 
-4. Modify example/src/App.js for testing
+1. Modify example/src/App.js for testing
 
    ```jsx
    import React from 'react'
@@ -116,19 +120,11 @@ In this Wiki, I would like to document how I create this React component and pub
 
    View the demo at http://localhost:3000/.
 
-5. Build application.
+1. Publish the component.
 
-   `npm run build`
-
-   `serve -s build`
-
-6. Run application.
-
-   `cd myfirstreac`
-
-   `npm start`
-
-   `HTTPS=true npm start`
+   ```bash
+   `npm publish`
+   ```
 
 
 ## References
