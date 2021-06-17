@@ -8,10 +8,6 @@
    ```bash
    npm install react react-dom
 
-   npm install jquery
-
-   npm install -g serve
-
    npm install yarn
    ```
 
