@@ -122,7 +122,7 @@
 1. Publish the component.
 
    ```bash
-   `npm publish`
+   npm publish
    ```
 
 
