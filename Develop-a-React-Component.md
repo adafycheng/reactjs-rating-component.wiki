@@ -1,6 +1,5 @@
-In this Wiki, I would like to document how I create this React component and publish it.
+>In this Wiki, I would like to document how I create this React component and publish it.
 
-# Development
 
 1. Prerequisites
 
