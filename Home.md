@@ -2,13 +2,15 @@
 
 1. Install libraries.
 
-   `npm install react react-dom`
+   ```bash
+   npm install react react-dom
 
-   `npm install -g serve`
+   npm install -g serve
 
-   `npm install jquery`
+   npm install jquery
 
-   `npm install yarn`
+   npm install yarn
+   ```
    
 2. Create a React application.
 
