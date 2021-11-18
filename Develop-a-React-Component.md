@@ -128,7 +128,7 @@
   "main": "dist/index.js",
   "module": "dist/index.modern.js",
   "source": "src/index.js",
-   ...
+   }
    ```
 
 1. Build the component.
