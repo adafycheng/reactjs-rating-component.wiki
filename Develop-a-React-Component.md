@@ -118,7 +118,8 @@
 1. Update package.json for versions.
 
    ```json
-   { "some": "json" }
+   { "some": "json",
+ "some2": "json2"}
    ```
 
 1. Build the component.
