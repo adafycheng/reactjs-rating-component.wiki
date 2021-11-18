@@ -118,8 +118,7 @@
 1. Update package.json for versions.
 
    ```yaml
-   {
-  "name": "reactjs-rating-component",
+   { "name": "reactjs-rating-component",
   "version": "1.0.4",
   "description": "A rating component built using React.js",
   "author": "adafycheng",
