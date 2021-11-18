@@ -117,7 +117,7 @@
 
 1. Update package.json for versions.
 
-   ```json
+   ```jsx
    {
   "name": "reactjs-rating-component",
   "version": "1.0.4",
