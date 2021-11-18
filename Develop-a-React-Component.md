@@ -33,7 +33,7 @@
 
    **Package Manager** yarn
 
-   ** Template** default
+   **Template** default
 
    In one terminal,
 
