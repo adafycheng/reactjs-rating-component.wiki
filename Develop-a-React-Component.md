@@ -19,6 +19,15 @@
    npm install -g create-react-library && create-react-library
    ```
 
+   Answer to questions
+   **Package Name** reactjs-rating-component
+   **Package Description** A rating component using React.js
+   **Author's GitHub Handle** adafycheng
+   **GitHub Repo Path** adafycheng/reactjs-rating-component
+   **License** MIT
+   **Package Manager** yarn
+   ** Template** default
+
    In one terminal,
 
    ```bash
