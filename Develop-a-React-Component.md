@@ -119,16 +119,15 @@
 
    ```json
    {
-    "one": 2,
-    "three": {
-        "point_1": "point_2",
-        "point_3": 3.4
-    },
-    "list": [
-        "one",
-        "two",
-        "three"
-    ]
+     "name": "reactjs-rating-component",
+     "version": "1.0.4",
+     "description": "A rating component built using React.js",
+     "author": "adafycheng",
+     "license": "MIT",
+     "repository": "adafycheng/reactjs-rating-component",
+     "main": "dist/index.js",
+     "module": "dist/index.modern.js",
+     "source": "src/index.js"
    }
    ```
 
