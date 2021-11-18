@@ -117,18 +117,8 @@
 
 1. Update package.json for versions.
 
-   ```jsx
-   {
-  "name": "reactjs-rating-component",
-  "version": "1.0.4",
-  "description": "A rating component built using React.js",
-  "author": "adafycheng",
-  "license": "MIT",
-  "repository": "adafycheng/reactjs-rating-component",
-  "main": "dist/index.js",
-  "module": "dist/index.modern.js",
-  "source": "src/index.js"
-   }
+   ```json
+   { "some": "json" }
    ```
 
 1. Build the component.
