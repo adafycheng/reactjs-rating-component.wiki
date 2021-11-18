@@ -117,8 +117,8 @@
 
 1. Update package.json for versions.
 
-```json
-{
+   ```json
+   {
     "one": 2,
     "three": {
         "point_1": "point_2",
@@ -129,8 +129,8 @@
         "two",
         "three"
     ]
-}
-```
+   }
+   ```
 
 1. Build the component.
 
