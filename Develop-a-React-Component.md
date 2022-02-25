@@ -157,7 +157,7 @@
 1. Publish the component.
 
    ```bash
-   nom login
+   npm login
    npm publish
    ```
 
